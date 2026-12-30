@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 290" role="img" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="14">
+<title>ResNet-18 test accuracy as channels are masked, with stored and recalibrated BatchNorm statistics</title>
+<path d="M46 244.0H490" stroke="#d1d9e0"/><text x="37" y="249.0" text-anchor="end" fill="#59636e">0</text>
+<path d="M46 188.0H490" stroke="#d1d9e0"/><text x="37" y="193.0" text-anchor="end" fill="#59636e">25</text>
+<path d="M46 132.0H490" stroke="#d1d9e0"/><text x="37" y="137.0" text-anchor="end" fill="#59636e">50</text>
+<path d="M46 76.0H490" stroke="#d1d9e0"/><text x="37" y="81.0" text-anchor="end" fill="#59636e">75</text>
+<path d="M46 20.0H490" stroke="#d1d9e0"/><text x="37" y="25.0" text-anchor="end" fill="#59636e">100</text>
+<text x="46.0" y="264" text-anchor="middle" fill="#59636e">0%</text>
+<text x="194.0" y="264" text-anchor="middle" fill="#59636e">30%</text>
+<text x="292.7" y="264" text-anchor="middle" fill="#59636e">50%</text>
+<text x="391.3" y="264" text-anchor="middle" fill="#59636e">70%</text>
+<text x="490.0" y="264" text-anchor="middle" fill="#59636e">90%</text>
+<text x="268.0" y="285" text-anchor="middle" fill="#59636e">channels masked at random</text>
+<path d="M194.0 197.2V57.3" stroke="#59636e" stroke-width="1.5" stroke-dasharray="3 4"/>
+<path d="M46.0 35.6L95.3 54.0L144.7 146.7L194.0 197.2L243.3 212.9L292.7 216.1L391.3 217.8L490.0 220.3" fill="none" stroke="#8c959f" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="194.0" cy="197.2" r="5.5" fill="#8c959f" stroke="#ffffff" stroke-width="2"/>
+<path d="M46.0 37.3L95.3 41.0L144.7 48.0L194.0 57.3L243.3 74.9L292.7 103.5L391.3 178.3L490.0 212.7" fill="none" stroke="#2f6f9f" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="194.0" cy="57.3" r="5.5" fill="#2f6f9f" stroke="#ffffff" stroke-width="2"/>
+<text x="205.0" y="50.3" fill="#1f2328" font-weight="600">83.3% recalibrated</text>
+<text x="183.0" y="209.2" text-anchor="end" fill="#1f2328" font-weight="600">20.9% stored</text>
+<path d="M504 29h18" stroke="#2f6f9f" stroke-width="3" stroke-linecap="round"/><text x="531" y="34" fill="#1f2328">Recalibrated<tspan x="531" dy="18" fill="#59636e">BatchNorm</tspan></text>
+<path d="M504 81h18" stroke="#8c959f" stroke-width="3" stroke-linecap="round"/><text x="531" y="86" fill="#1f2328">Stored<tspan x="531" dy="18" fill="#59636e">BatchNorm</tspan></text>
+</svg>

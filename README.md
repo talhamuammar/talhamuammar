@@ -1,79 +1,87 @@
-<div align="center">
-  <img src="./assets/hero.svg" width="100%" alt="Talha Muammar — The Art of Computational Magic. Artificial Intelligence, Applied Research and Software Engineering." />
+<a href="https://giphy.com/gifs/gameofthrones-hbo-game-of-thrones-got-5AwCyy95m32mJGMMVvq"><img align="right" width="340" src="https://media.giphy.com/media/5AwCyy95m32mJGMMVvq/giphy-downsized.gif" alt="A direwolf crossing the snow beyond the Wall, from Game of Thrones"></a>
 
-  <p>
-    <a href="#the-wizard-behind-the-code">The Wizard</a> &nbsp; · &nbsp;
-    <a href="#the-grimoire-of-projects">The Grimoire</a> &nbsp; · &nbsp;
-    <a href="#the-spellbook">The Spellbook</a> &nbsp; · &nbsp;
-    <a href="#the-marauders-map">The Map</a> &nbsp; · &nbsp;
-    <a href="#owl-post">Owl Post</a>
-  </p>
-</div>
+# Talha Muammar
 
-## The Wizard Behind the Code
+I'm a computer science undergraduate at North South University in Dhaka, and most of my time goes into **deep learning**: computer vision, language models, and what happens inside a network when something breaks.
 
-> *The interesting part of magic is understanding how it works.*
+Lately I've been switching off parts of trained networks and measuring what they can still do.
 
-I'm **Talha Muammar**, a computer science undergraduate drawn to the mathematics of intelligence, the behaviour of neural networks, and the engineering of systems that adapt.
+House Stark, if anyone asks.
 
-My work spans three complementary directions: **experimental deep learning**, **resource-aware systems programming**, and **full-stack software engineering**. I enjoy investigating how things work, building implementations from first principles, and finding out where they fail.
+<br clear="right">
 
-<div align="center"><img src="./assets/divider.svg" width="100%" alt="" /></div>
+## What the metric says, and what I'd rather know
 
-## The Grimoire of Projects
+```diff
+@@ deep learning @@
+- the loss is still going down
++ is it learning, or memorising?
+@@ computer vision @@
+- top-1 prediction: correct
++ what in the image did it need?
+@@ natural language processing @@
+- the next word sounds right
++ does it know, or just sound right?
+@@ reasoning @@
+- final answer: correct
++ does every step hold up?
+@@ robustness @@
+- 30% of channels gone: 20.9% accuracy
++ is that lost, or out of reach?
+```
 
-<a href="https://github.com/talhamuammar/neuro-resilience">
-  <img src="./assets/neuro.svg" width="100%" alt="NeuroResilience — The Restricted Section. Neural network resilience, structural redundancy, normalization and post-damage recovery across CNNs, ResNet-18 and Vision Transformers." />
-</a>
+I went after that last one properly.
 
-**Research question:** How much damage can a neural network sustain, and what enables it to recover? An empirical investigation into structural redundancy, fault tolerance, normalization effects and post-damage recovery.
+## NeuroResilience
 
-[Explore the experiments and report →](https://github.com/talhamuammar/neuro-resilience)
+**How resilient are neural networks when parts of their architecture fail, and to what extent can they recover?**
 
-<a href="https://github.com/talhamuammar/reactor">
-  <img src="./assets/reactor.svg" width="100%" alt="REACTOR — The Alchemy of Systems. C++ Linux adaptive process recycling, shared-memory IPC, dynamic worker scaling, memory reclamation and failure recovery." />
-</a>
+An independent study. I trained a CNN, a ResNet-18 and a small Vision Transformer from scratch on CIFAR-10, then masked up to 90% of their channels or neurons, chosen at random or by how active they were.
 
-**Systems challenge:** How can an execution engine reuse processes while adapting to resource pressure? A Linux-oriented C++ engine combining dynamic worker scaling, shared-memory IPC, process state reset, memory reclamation and failure recovery.
+With 30% of its channels gone, the ResNet-18 falls from 93.0% to 20.9% accuracy and looks finished. Re-estimate its BatchNorm statistics, without touching a single learned weight, and it climbs back to 83.3%. Most of that drop came from statistics describing a network that no longer existed.
 
-[Inspect the architecture and implementation →](https://github.com/talhamuammar/reactor)
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/resnet-recalibration-dark.svg">
+  <img width="600" src="assets/resnet-recalibration-light.svg" alt="Line chart of ResNet-18 test accuracy against the share of channels masked. At 30% masked, accuracy is 20.9% with stored BatchNorm statistics and 83.3% after recalibration. The gap closes under heavy damage.">
+</picture>
 
-<a href="https://github.com/talhamuammar/common-ground">
-  <img src="./assets/common.svg" width="100%" alt="CommonGround — The Great Hall. Full-stack social network built with Next.js, NestJS, TypeScript and PostgreSQL." />
-</a>
+<sub>ResNet-18 test accuracy (%), averaged over three training seeds and five random masks. Plotted from the study's <a href="https://github.com/talhamuammar/neuro-resilience/blob/main/results/summary.json">published results</a>.</sub>
 
-**Engineering challenge:** How do the moving parts of a social platform fit together? A typed web application and modular REST API backed by relational models for media posts, threaded discussions, relationships, reactions and notifications.
+Five epochs of fine-tuning, with the damage left in place, win back 94 to 98.5% of the lost accuracy in the CNN and the ResNet. The limits, including why this doesn't rank the three architectures, are in the paper.
 
-[Explore the application and API →](https://github.com/talhamuammar/common-ground)
+**[Code and results](https://github.com/talhamuammar/neuro-resilience)** &nbsp;·&nbsp; **[Paper (PDF)](https://github.com/talhamuammar/neuro-resilience/blob/main/paper/neuroresilience.pdf)**
 
-<div align="center"><img src="./assets/divider.svg" width="100%" alt="" /></div>
+## Tools
 
-## The Spellbook
+<p>
+  <img src="assets/icons/python.svg" height="40" alt="Python" title="Python">&nbsp;&nbsp;&nbsp;
+  <img src="assets/icons/pytorch.svg" height="40" alt="PyTorch" title="PyTorch">&nbsp;&nbsp;&nbsp;
+  <img src="assets/icons/cuda.svg" height="40" alt="NVIDIA CUDA" title="NVIDIA CUDA">&nbsp;&nbsp;&nbsp;
+  <img src="assets/icons/huggingface.svg" height="40" alt="Hugging Face" title="Hugging Face">&nbsp;&nbsp;&nbsp;
+  <img src="assets/icons/opencv.svg" height="40" alt="OpenCV" title="OpenCV">&nbsp;&nbsp;&nbsp;
+  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/icons/scikitlearn-dark.svg"><img src="assets/icons/scikitlearn.svg" height="40" alt="scikit-learn" title="scikit-learn"></picture>
+</p>
+<p>
+  <img src="assets/icons/numpy.svg" height="26" alt="NumPy" title="NumPy">&nbsp;&nbsp;&nbsp;
+  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/icons/pandas-dark.svg"><img src="assets/icons/pandas.svg" height="26" alt="pandas" title="pandas"></picture>&nbsp;&nbsp;&nbsp;
+  <img src="assets/icons/jupyter.svg" height="26" alt="Jupyter" title="Jupyter">&nbsp;&nbsp;&nbsp;
+  <img src="assets/icons/kaggle.svg" height="26" alt="Kaggle" title="Kaggle">&nbsp;&nbsp;&nbsp;
+  <img src="assets/icons/googlecolab.svg" height="26" alt="Google Colab" title="Google Colab">&nbsp;&nbsp;&nbsp;
+  <img src="assets/icons/git.svg" height="26" alt="Git" title="Git">&nbsp;&nbsp;&nbsp;
+  <img src="assets/icons/cplusplus.svg" height="26" alt="C++" title="C++">&nbsp;&nbsp;&nbsp;
+  <img src="assets/icons/typescript.svg" height="26" alt="TypeScript" title="TypeScript">
+</p>
 
-<div align="center">
-  <img src="./assets/spellbook.svg" width="100%" alt="Transfiguration: PyTorch, deep learning, model evaluation and neural networks. Ancient Runes: Python, C++, TypeScript, Linux, IPC and systems design. Charms: Next.js, NestJS, React, PostgreSQL, Prisma and REST." />
-</div>
+## Side quests
 
-**What I enjoy exploring:** model robustness, computer vision, neural architectures, mathematical reasoning and adaptive computing systems.
+**[REACTOR](https://github.com/talhamuammar/reactor)** &nbsp;<sub>C++23, Linux</sub><br>
+Giving every task its own process contains crashes, but creating processes is slow. REACTOR keeps workers alive and recycles them: it scales their number with demand, passes input through shared memory, resets state between tasks, and hands idle memory back to the kernel.
 
-<div align="center"><img src="./assets/divider.svg" width="100%" alt="" /></div>
+**[CommonGround](https://github.com/talhamuammar/common-ground)** &nbsp;<sub>Next.js, NestJS, TypeScript, PostgreSQL</sub><br>
+A social network built end to end. Follows, friendships, threaded comments and reactions are modelled as relations in Postgres, behind a modular API that handles authentication, image posts and notifications.
 
-## The Marauder's Map
+<br>
 
-<a href="https://github.com/talhamuammar#js-contribution-activity">
-  <img src="./assets/marauders-map.svg" width="100%" alt="GitHub contribution calendar, snapshot on December 30, 2026: 26 displayed contributions in the last year. Open GitHub for the current contribution activity." />
-</a>
+<p align="center"><i>The North remembers.</i><br><sub>So does a ResNet, if you recalibrate it.</sub></p>
 
-<sub>Source: my public GitHub contribution calendar, observed 30 December 2026. This illustration is a dated snapshot; the [live activity record](https://github.com/talhamuammar#js-contribution-activity) is authoritative.</sub>
-
-<div align="center"><img src="./assets/divider.svg" width="100%" alt="" /></div>
-
-## Owl Post
-
-Interested in AI experiments, systems projects or technical collaboration?
-
-**[Find me on GitHub — @talhamuammar](https://github.com/talhamuammar)** &nbsp; · &nbsp; [Explore my repositories](https://github.com/talhamuammar?tab=repositories)
-
-<div align="center">
-  <img src="./assets/footer.svg" width="100%" alt="Mischief Managed. The next chapter is still being written." />
-</div>
+<p align="right"><sub><a href="assets/CREDITS.md">Image credits</a></sub></p>
