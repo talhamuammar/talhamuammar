@@ -1,6 +1,6 @@
 <p align="center">
-  <a href="https://tenor.com/view/dragons-over-winterfell-drogon-rhaegal-house-stark-the-north-gif-14060452">
-    <img src="https://media1.tenor.com/m/oVS3WqHIvwoAAAAC/dragons-over-winterfell-drogon.gif" width="640" alt="Dragons flying over a snow-covered Winterfell — Game of Thrones, HBO">
+  <a href="https://tenor.com/view/house-stark-stark-stark-bannerman-winterfell-stark-bannerman-looking-to-winterfell-gif-10962683259683812372">
+    <img src="https://media1.tenor.com/m/mCNGV4aTNBQAAAAd/house-stark-stark.gif" width="100%" alt="House Stark bannerman overlooking Winterfell">
   </a>
 </p>
 
