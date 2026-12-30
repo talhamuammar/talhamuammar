@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="112" viewBox="0 0 640 112" role="img" aria-label="AI interests: machine learning, deep learning, computer vision and natural language processing">
+  <g font-family="Arial, Helvetica, sans-serif" text-anchor="middle">
+    <text x="320" y="22" font-size="11" font-weight="600" fill="#9DAFC1" letter-spacing="1.8">AREAS OF INTEREST</text>
+    <text x="320" y="47" font-size="20" font-weight="600" fill="#C7D5E3">Artificial Intelligence</text>
+    <path d="M320 56V65 M86 65H554 M86 65V76 M242 65V76 M398 65V76 M554 65V76" fill="none" stroke="#586B80" stroke-width="1.2"/>
+    <g font-size="14" font-weight="600" fill="#C7D5E3">
+      <text x="86" y="94">Machine Learning</text>
+      <text x="242" y="94">Deep Learning</text>
+      <text x="398" y="94">Computer Vision</text>
+      <text x="554" y="92">Natural Language</text>
+      <text x="554" y="108">Processing</text>
+    </g>
+  </g>
+</svg>
