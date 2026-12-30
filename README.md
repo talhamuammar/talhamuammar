@@ -1,57 +1,52 @@
 <p align="center">
-  <a href="https://giphy.com/gifs/gameofthrones-hbo-game-of-thrones-got-5AwCyy95m32mJGMMVvq"><img src="https://media.giphy.com/media/5AwCyy95m32mJGMMVvq/giphy-downsized.gif" width="720" alt="Game of Thrones — a direwolf in the snow"></a>
+  <img src="assets/north.jpg" width="100%" alt="Svínafellsjökull, Iceland — filming location beyond the Wall in Game of Thrones">
 </p>
 
-<h1 align="center">T A L H A &nbsp; M U A M M A R</h1>
-<p align="center"><i>The North remembers.</i></p>
+<h1 align="center">TALHA MUAMMAR</h1>
+<p align="center">Computer Science Undergraduate<br><em>The North remembers.</em></p>
 
-I'm a CS undergraduate. Most of my time goes into training neural networks, reading papers and running experiments. I'm particularly interested in what models learn and where they fail.
+## About me
 
-## Beyond the Wall
+I'm a computer science undergraduate with a primary interest in artificial intelligence. I spend my time learning, training models, running experiments and building software.
 
-```text
-Artificial intelligence
-└── Machine learning
-    └── Deep learning
-        ├── Vision      /  how machines see
-        ├── Language    /  how machines understand text
-        └── Robustness  /  what happens when networks fail
-```
+## Areas of interest
 
-<p><sub>Model development</sub><br>
-  <img src="assets/icons/python.svg" height="30" alt="python" title="python">&nbsp;
-  <img src="assets/icons/pytorch.svg" height="30" alt="pytorch" title="pytorch">&nbsp;
-  <img src="assets/icons/cuda.svg" height="30" alt="cuda" title="cuda">&nbsp;
-  <img src="assets/icons/huggingface.svg" height="30" alt="huggingface" title="huggingface">&nbsp;
-  <img src="assets/icons/opencv.svg" height="30" alt="opencv" title="opencv">&nbsp;
-  <img src="assets/icons/scikitlearn.svg" height="30" alt="scikitlearn" title="scikitlearn">&nbsp;
+**Artificial Intelligence** · Machine Learning · Deep Learning
+
+Computer Vision · Natural Language Processing
+
+I also explore systems programming, software engineering and databases.
+
+## Tools I work with
+
+<sub>AI & model development</sub>
+
+<p>
+  <img src="assets/icons/python.svg" height="32" alt="Python" title="Python">&nbsp;&nbsp;
+  <img src="assets/icons/pytorch.svg" height="32" alt="PyTorch" title="PyTorch">&nbsp;&nbsp;
+  <img src="assets/icons/cuda.jpg" height="32" alt="NVIDIA CUDA" title="NVIDIA CUDA">&nbsp;&nbsp;
+  <img src="assets/icons/huggingface.svg" height="32" alt="Hugging Face" title="Hugging Face">&nbsp;&nbsp;
+  <img src="assets/icons/opencv.svg" height="32" alt="OpenCV" title="OpenCV">&nbsp;&nbsp;
+  <img src="assets/icons/scikitlearn.svg" height="32" alt="scikit-learn" title="scikit-learn">&nbsp;&nbsp;
 </p>
 
-<p><sub>Experiments</sub><br>
-  <img src="assets/icons/numpy.svg" height="30" alt="numpy" title="numpy">&nbsp;
-  <img src="assets/icons/pandas.svg" height="30" alt="pandas" title="pandas">&nbsp;
-  <img src="assets/icons/jupyter.svg" height="30" alt="jupyter" title="jupyter">&nbsp;
-  <img src="assets/icons/kaggle.svg" height="30" alt="kaggle" title="kaggle">&nbsp;
-  <img src="assets/icons/googlecolab.svg" height="30" alt="googlecolab" title="googlecolab">&nbsp;
-  <img src="assets/icons/git.svg" height="30" alt="git" title="git">&nbsp;
+<sub>Data & experimentation</sub>
+
+<p>
+  <img src="assets/icons/numpy.svg" height="32" alt="NumPy" title="NumPy">&nbsp;&nbsp;
+  <img src="assets/icons/pandas.svg" height="32" alt="pandas" title="pandas">&nbsp;&nbsp;
+  <img src="assets/icons/jupyter.svg" height="32" alt="Jupyter" title="Jupyter">&nbsp;&nbsp;
+  <img src="assets/icons/kaggle.svg" height="32" alt="Kaggle" title="Kaggle">&nbsp;&nbsp;
+  <img src="assets/icons/googlecolab.svg" height="32" alt="Google Colab" title="Google Colab">&nbsp;&nbsp;
+  <img src="assets/icons/git.svg" height="32" alt="Git" title="Git">&nbsp;&nbsp;
 </p>
 
-## Research notebook
+## My work
 
-**[NeuroResilience](https://github.com/talhamuammar/neuro-resilience)** · Independent deep learning study
+[NeuroResilience](https://github.com/talhamuammar/neuro-resilience) · [REACTOR](https://github.com/talhamuammar/reactor) · [CommonGround](https://github.com/talhamuammar/common-ground)
 
-How much of a neural network can fail before it stops functioning — and how much can it recover?
-
-Experiments on CNNs, ResNet-18 and Vision Transformers investigate structural redundancy, fault tolerance and post-damage recovery.
-
-[Code & results](https://github.com/talhamuammar/neuro-resilience) · [Paper](https://github.com/talhamuammar/neuro-resilience/blob/main/paper/neuroresilience.pdf)
-
-### Side quests
-
-**[REACTOR](https://github.com/talhamuammar/reactor)** — Adaptive process recycling and execution for Linux. `C++`
-
-**[CommonGround](https://github.com/talhamuammar/common-ground)** — Social networking, from database to interface. `TypeScript` `PostgreSQL`
+[All repositories](https://github.com/talhamuammar?tab=repositories)
 
 ---
-<p align="center"><i>Winter is coming.</i></p>
-<p align="center"><sub><a href="assets/CREDITS.md">Image credits</a></sub></p>
+
+<p align="center"><em>Winter is coming.</em><br><sub><a href="assets/CREDITS.md">Image credits</a></sub></p>
